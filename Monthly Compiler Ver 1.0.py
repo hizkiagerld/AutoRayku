@@ -26,7 +26,7 @@ from docx.oxml.ns import qn
 from datetime import datetime
 
 # ==============================================================================
-# "PABRIK" EKSTRAKSI DATA 
+# EKSTRAKSI DATA 
 # ==============================================================================
 def extract_data_from_docx(docx_path):
     try:
@@ -72,7 +72,7 @@ def extract_data_from_docx(docx_path):
             if len(cells_text) < 2 or cells_text[0] == "No." or cells_text[0] == "":
                 continue
             
-            # --- LOGIKA PARSING "DETEKTIF 2.0" ---
+            # --- LOGIKA PARSING ---
             title, media, journalist, date, link, page_number = "", "-", "-", None, "-", "-"
             combined_text = cells_text[1].strip()
             
@@ -119,11 +119,11 @@ def extract_data_from_docx(docx_path):
             if not title and not media and not journalist and not date:
                 title = combined_text
 
-            # --- PERBAIKAN DI SINI ---
+            
             data['Category'].append(current_category)
             data['Date'].append(date)
             data['Title'].append(title)
-            # Menggunakan .title() untuk kapitalisasi setiap awal kata
+            # Using .title() for Capitalization word in every title
             data['Media'].append(media.title()) 
             data['Journalist'].append(journalist)
             data['Page Number'].append(page_number)
@@ -142,7 +142,7 @@ root_folder_path = r"C:\Users\DELL\OneDrive\Work\Media Monitoring\1. ASSA\6. Jun
 all_dataframes = []
 
 print(f"Memulai Misi Pencarian di folder: '{root_folder_path}'")
-# 3. Jalankan Misi Pencarian
+# 3. Search Features
 for dirpath, dirnames, filenames in os.walk(root_folder_path):
     for filename in filenames:
         if filename.lower().endswith('.docx'):
