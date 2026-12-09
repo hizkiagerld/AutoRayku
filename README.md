@@ -1,4 +1,4 @@
-# Monthly Media Monitoring Report Compiler
+# AutoRayku, Your Monthly Media Monitoring Report Compiler
 
 This is a Python script to automatically compile monthly media monitoring reports from multiple Word files into one neat Excel file with multiple sheet categories.
 
