@@ -1,16 +1,15 @@
 # -*- coding: utf-8 -*-
 """
 ================================================================================
-Monthly Media Monitoring Report Compiler
+AutoRayku, Monthly Media Monitoring Report Compiler
 ================================================================================
 * Author      : Hizkia Gerald Garibaldi
 * Email       : hgeraldgaribaldi@gmail.com
 * Version     : 1.0.0
-* Last Update : 8 Juli 2025]
+* Last Update : 8 September 2025
 * Description : Script to compile media monitoring daily reports from 
 * Word file into one monthly report Excel File.
 *
-* Developed with guidance and assistance from Google's AI, Gemini.
 *
 * This software is licensed under the MIT License.
 * Copyright (c) [2025] Hizkia Gerald Garibaldi
@@ -136,7 +135,7 @@ def extract_data_from_docx(docx_path):
 # ==============================================================================
 
 # 1. Root Folder Path
-root_folder_path = r"C:\Users\DELL\OneDrive\Work\Media Monitoring\1. ASSA\6. Juni"
+root_folder_path = "/Users/hizkiagerald/Downloads/AutoRayku Test"
 
 # 2. Empty "In-Tray"
 all_dataframes = []
