@@ -1,3 +1,5 @@
+![AutoRayku Banner](assets/autorayku-logo.png)
+
 # AutoRayku: Your Monthly Media Monitoring Report Compiler
 
 AutoRayku turns dozens of separate Word media monitoring files into one tidy monthly Excel report in seconds. Instead of copying and pasting news tables manually, you only need to run this tool once on your monthly folder. It runs on Python and handles all the sorting and table formatting automatically.
