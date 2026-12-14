@@ -1,24 +1,35 @@
-# AutoRayku, Your Monthly Media Monitoring Report Compiler
+# AutoRayku: Your Monthly Media Monitoring Report Compiler
 
-This is a Python script to automatically compile monthly media monitoring reports from multiple Word files into one neat Excel file with multiple sheet categories.
+AutoRayku turns dozens of separate Word media monitoring files into one tidy monthly Excel report in seconds. Instead of copying and pasting news tables manually, you only need to run this tool once on your monthly folder. It runs on Python and handles all the sorting and table formatting automatically.
 
 ## Features
 
-- Automatically search for all `.docx` files inside folders and sub-folders.
-- Extracts news data from tables inside Word files.
-- Combines multiple news categories into one main category.
-- Generates a single Excel file with separate sheets for each news category.
-- Format headers (yellow, center-aligned) and cells (wrap text).
-- Set column widths automatically.
+- **Finds all reports automatically:** Searches your main monthly folder and all sub-folders for Word (`.docx`) files.
+- **Reads news tables:** Extracts news data directly from tables inside each Word file.
+- **Groups related topics:** Combines multiple related news categories into main categories.
+- **Organizes into Excel tabs:** Generates a single Excel file with a separate sheet for each main news category.
+- **Formats the table neatly:** Formats headers (yellow, center-aligned) and cells (wrap text) so long titles stay easy to read.
+- **Adjusts column sizes:** Sets column widths automatically so text does not look cramped or cut off.
 
-## How to use
+## How to Use
 
-1.  Make sure all required libraries are installed: `pip install pandas python-docx xlsxwriter`
-2.  Open the file `monthly_compiler.py`.
-3.  Change the path in the `root_folder_path` variable to point to the main folder of the month you want to process.
-4.  Run the script: `python monthly_compiler.py`
+Before you start, make sure **Python** is installed on your computer.
+
+1. **Install the required helper packages (first time only):**
+   If this is your first time using AutoRayku, open **Command Prompt** (Windows) or **Terminal** (Mac). Run this command:
+   ```bash
+   pip install pandas python-docx xlsxwriter
+   ```
+2. **Open the script file:**
+   Open `monthly_compiler.py` using a plain text editor such as **Notepad** or **TextEdit**.
+3. **Choose your monthly folder:**
+   Find `root_folder_path` inside the file. Change its folder address (path) to point to the main folder of the month you want to process.
+4. **Run AutoRayku:**
+   In **Command Prompt** or **Terminal**, move to the folder where `monthly_compiler.py` is saved. Run this command:
+   ```bash
+   python monthly_compiler.py
+   ```
 
 ## Acknowledgements
 
-This script was developed by myself with purpose to make automation easier.
-
+I developed AutoRayku to remove repetitive manual recap work and make monthly report automation easier for everyone.
